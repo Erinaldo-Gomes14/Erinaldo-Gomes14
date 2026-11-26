@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Erinaldo-Gomes14/Erinaldo-Gomes14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+```text
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+███████╗██████╗ ██╗███╗   ██╗ █████╗ ██╗     ██████╗  ██████╗ 
+██╔════╝██╔══██╗██║████╗  ██║██╔══██╗██║     ██╔══██╗██╔═══██╗
+█████╗  ██████╔╝██║██╔██╗ ██║███████║██║     ██║  ██║██║   ██║
+██╔══╝  ██╔══██╗██║██║╚██╗██║██╔══██║██║     ██║  ██║██║   ██║
+███████╗██║  ██║██║██║ ╚████║██║  ██║███████╗██████╔╝╚██████╔╝
+╚══════╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝╚═════╝  ╚═════╝ 
+                                                              
+             ██████╗  ██████╗ ███╗   ███╗███████╗███████╗     
+            ██╔════╝ ██╔═══██╗████╗ ████║██╔════╝██╔════╝     
+            ██║  ███╗██║   ██║██╔████╔██║█████╗  ███████╗     
+            ██║   ██║██║   ██║██║╚██╔╝██║██╔══╝  ╚════██║     
+            ╚██████╔╝╚██████╔╝██║ ╚═╝ ██║███████╗███████║     
+             ╚═════╝  ╚═════╝ ╚═╝     ╚═╝╚══════╝╚══════╝     
+```
+<img src="guerreiro-pixel.svg" alt="Guerreiro medieval pixelado" width="300" />
+
+### 🐍 Programador Python | 🎓 Desenvolvimento de Sistemas — EEEP Maria Carmem Vieira Moreira
+Me chamo Erinaldo, e atualmente estou participando como aluno no curso técnico em Desenvolvimento de Sistemas integrado na minha escola. Me desejo tornar um profissional em Educação Física. Gosto de dar o meu melhor em tudo o que faço! <p>💧 Beba água!</p>
+
+<a href="mailto:paizingtm7@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.python.org">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+</a>
+
+</div>
+
+---
+
