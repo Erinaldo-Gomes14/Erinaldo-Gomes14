@@ -22,6 +22,8 @@
 ###  Programador Python | Cursando - Desenvolvimento de Sistemas — EEEP Maria Carmem Vieira Moreira
 Me chamo Erinaldo, e atualmente estou participando como aluno no curso técnico em Desenvolvimento de Sistemas integrado na minha escola. Me desejo tornar um profissional em Educação Física e sempre fazer tudo do melhor jeito.
 
+![Foco](https://img.shields.io/badge/Foco-L%C3%B3gica%20de%20Programa%C3%A7%C3%A3o-orange)
+
 
 ## *Olá, eu sou o Erinaldo!*
 
