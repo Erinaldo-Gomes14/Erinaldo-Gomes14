@@ -48,7 +48,10 @@ Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocí
 | **Funções e procedimentos** | Organização e reutilização de código |<p>
 
 --- - - - - - - -
-
+## **Atenção**
+| Todos os códigos estão separados em `.por`( para PORTUGOL) e `.py` ( para PYTHON)
+-----------
+## `**DIVIRTA-SE**`
 
 <a href="mailto:paizingtm7@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
