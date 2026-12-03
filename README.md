@@ -22,6 +22,11 @@
 ### 🐍 Programador Python | 🎓 Desenvolvimento de Sistemas — EEEP Maria Carmem Vieira Moreira
 Me chamo Erinaldo, e atualmente estou participando como aluno no curso técnico em Desenvolvimento de Sistemas integrado na minha escola. Me desejo tornar um profissional em Educação Física. Gosto de dar o meu melhor em tudo o que faço! <p> "é um read.me curto, mas com a explicação necessária, até porque, com poucas palavras, se cria o dicionário"</p> <p>💧 Beba água!</p>
 
+## 👋 Olá, eu sou o Erinaldo!
+
+Sou estudante de **Desenvolvimento de Sistemas** e criei este repositório para organizar e compartilhar as atividades de **Lógica de Programação** que estou resolvendo ao longo do curso.
+
+Aqui você vai encontrar meus exercícios, testes e a evolução do meu raciocínio lógico, do básico ao mais avançado. 🚀
 <a href="mailto:paizingtm7@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
